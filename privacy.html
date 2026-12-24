@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitya Paath: privacy policy / नित्य पाठ: निजता नीति</title>
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Saffron paper: src/design/tokens.ts, lightPalette (as index.html) */
+    --bg: #FFF7E8;
+    --surface: #FFFFFF;
+    --surface-2: #FFEED2;
+    --line: #F0D9B5;
+    --ink: #3A0B12;
+    --ink-2: #7A4B3A;
+    --accent-text: #B4430A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Indigo night: src/design/tokens.ts, darkPalette (as index.html) */
+      --bg: #100C36;
+      --surface: #1B1554;
+      --surface-2: #271E6E;
+      --line: #352B85;
+      --ink: #FFF4E0;
+      --ink-2: #CFC6EE;
+      --accent-text: #FFB81C;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Mukta", "Noto Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.1rem 4rem;
+  }
+  header {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  h1 {
+    font-family: "Tiro Devanagari Hindi", Georgia, serif;
+    font-size: 1.55rem;
+    line-height: 1.3;
+    margin: 0 0 .35rem;
+  }
+  .sub { color: var(--ink-2); font-size: .95rem; margin: 0; }
+  h2 {
+    font-size: 1.12rem;
+    line-height: 1.35;
+    margin: 2rem 0 .6rem;
+    color: var(--accent-text);
+  }
+  p { margin: 0 0 .9rem; }
+  ul { margin: 0 0 .9rem; padding-left: 1.2rem; }
+  li { margin: 0 0 .3rem; }
+  code { font-size: .92em; }
+  .note {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: .85rem 1rem;
+    font-size: .95rem;
+    color: var(--ink-2);
+  }
+  .hi { font-family: "Tiro Devanagari Hindi", "Nirmala UI", "Mangal", serif; }
+  .hi p, .hi li { font-size: 1.02rem; line-height: 1.85; }
+  .langmark {
+    display: inline-block;
+    font-size: .78rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: .12rem .6rem;
+    margin-bottom: 1rem;
+  }
+  /* Letter spacing pulls Devanagari's joined letters apart. */
+  .hi .langmark { letter-spacing: 0; font-size: .85rem; }
+  a { color: var(--accent-text); overflow-wrap: anywhere; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-2);
+    font-size: .88rem;
+  }
+  strong { color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Nitya Paath: privacy policy</h1>
+    <p class="sub">नित्य पाठ: निजता नीति</p>
+    <p class="sub">Applies to the Android app <code>com.nityapaath.app</code>, version 1.0.0.<br>
+    In force from 2026-12-23 (IST).</p>
+    <nav aria-label="Languages">
+      <a href="#english">English</a>
+      <a href="#hindi" lang="hi">हिंदी</a>
+      <a href="index.html">Download page</a>
+    </nav>
+  </header>
+
+  <section id="english" lang="en">
+    <span class="langmark">English</span>
+    <p>Nitya Paath reads the Ramcharitmanas, the Hanuman Chalisa and the Bhagavad Gita as a card-by-card feed. It needs no account and no sign-in, and it makes no network requests: the whole text, and everything the app shows, is inside the installed app.</p>
+    <p>No data leaves your phone. The app collects no data and shares none. There is no analytics, no crash reporting, no advertising and no third-party SDK that sends anything off the device. The release build asks for no Internet permission at all, so Android refuses every network connection the app could try to make.</p>
+
+    <h2>What is stored on the phone</h2>
+    <p>These are kept in a single file in the app's own private storage, which no other app can read:</p>
+    <ul>
+      <li>your reading position in each text (Ramcharitmanas, Sundarkand, Chalisa, Gita), with pass counts and streak days;</li>
+      <li>your saved verses (bookmarks);</li>
+      <li>your reminder times, and whether each reminder is on;</li>
+      <li>your settings: text size, what a card shows, theme, and the onboarding choices.</li>
+    </ul>
+    <p>They never leave the phone. Uninstalling the app, or clearing its storage in Android settings, deletes them.</p>
+
+    <h2>Reminders</h2>
+    <p>The reminders are local notifications. They are scheduled by Android on this device at the times you set, and nothing about them is sent anywhere. You can switch them off at any time on the settings screen, and Android's own notification settings can block them too.</p>
+
+    <h2>Sharing a card</h2>
+    <p>When you tap share, the app draws an image of that card on the phone and hands it to Android's own share sheet. Nothing is sent until you pick an app there, and what goes is one picture with the verse, its meaning and this app's web address. It holds no personal information.</p>
+
+    <h2>The external links</h2>
+    <p>The About page has links to the Open Database Licence, the text database, the download page for new versions and the support page. The Privacy page links to the support page. Each opens your own browser. The app itself has no browser and no network access.</p>
+
+    <h2>Children</h2>
+    <p>The app collects no data from anyone, children included, and has no account, no purchase and no advertising.</p>
+
+    <h2>Changes</h2>
+    <p>If a future version of the app collects anything, this page will say so before that version is released, and the version number and date above will change.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="https://github.com/kaustubhupadhyaya/nitya-paath/issues">https://github.com/kaustubhupadhyaya/nitya-paath/issues</a></p>
+  </section>
+
+  <hr>
+
+  <section id="hindi" lang="hi" class="hi">
+    <span class="langmark">हिंदी</span>
+    <p>नित्य पाठ रामचरितमानस, हनुमान चालीसा और भगवद्गीता को एक-एक कार्ड में पढ़ने का ऐप है। इसमें कोई खाता या साइन-इन नहीं चाहिए, और यह कोई नेटवर्क अनुरोध नहीं करता: पूरा पाठ, और ऐप जो कुछ दिखाता है, सब स्थापित ऐप के भीतर ही है।</p>
+    <p>आपके फ़ोन से कोई डेटा बाहर नहीं जाता। ऐप कोई डेटा इकट्ठा नहीं करता और किसी के साथ साझा नहीं करता। न एनालिटिक्स है, न क्रैश रिपोर्टिंग, न विज्ञापन, और न कोई तीसरा-पक्ष एसडीके जो फ़ोन से बाहर कुछ भेजता हो। रिलीज़ बिल्ड इंटरनेट की अनुमति ही नहीं मांगता, इसलिए Android ऐप का हर नेटवर्क संपर्क रोक देता है।</p>
+
+    <h2>फ़ोन पर क्या सहेजा जाता है</h2>
+    <p>यह सब ऐप की अपनी निजी स्टोरेज की एक फ़ाइल में रहता है, जिसे कोई दूसरा ऐप नहीं पढ़ सकता:</p>
+    <ul>
+      <li>हर पाठ (रामचरितमानस, सुंदरकांड, चालीसा, गीता) में आपकी पढ़ने की जगह, पूरे किए पाठ की गिनती और लगातार दिन;</li>
+      <li>आपके सहेजे गए पद (बुकमार्क);</li>
+      <li>रिमाइंडर के समय, और कौन-सा रिमाइंडर चालू है;</li>
+      <li>आपकी सेटिंग: पाठ का आकार, कार्ड पर क्या दिखे, थीम, और शुरुआत में चुनी बातें।</li>
+    </ul>
+    <p>वे कभी फ़ोन से बाहर नहीं जाते। ऐप हटाने या Android सेटिंग में उसकी स्टोरेज मिटाने पर वे मिट जाते हैं।</p>
+
+    <h2>रिमाइंडर</h2>
+    <p>रिमाइंडर लोकल सूचनाएँ हैं। वे आपके चुने समय पर Android द्वारा इसी फ़ोन पर तय होती हैं, और उनके बारे में कुछ भी कहीं नहीं भेजा जाता। आप इन्हें सेटिंग स्क्रीन से कभी भी बंद कर सकते हैं, और Android की अपनी सूचना सेटिंग भी उन्हें रोक सकती है।</p>
+
+    <h2>कार्ड साझा करना</h2>
+    <p>जब आप साझा करने का बटन दबाते हैं, ऐप उस कार्ड की तस्वीर फ़ोन पर ही बनाकर Android की अपनी शेयर शीट को देता है। जब तक आप वहाँ कोई ऐप नहीं चुनते, कुछ नहीं भेजा जाता। जो भेजा जाता है वह एक तस्वीर है, जिसमें पद, उसका अर्थ और इस ऐप का वेब पता होता है। उसमें कोई निजी जानकारी नहीं होती।</p>
+
+    <h2>बाहरी लिंक</h2>
+    <p>"ऐप के बारे में" पृष्ठ पर Open Database Licence, पाठ-डेटाबेस, नए संस्करणों के डाउनलोड पृष्ठ और सहायता पृष्ठ के लिंक हैं। "निजता" पृष्ठ पर सहायता पृष्ठ का लिंक है। हर लिंक आपका अपना ब्राउज़र खोलता है। ऐप में स्वयं कोई ब्राउज़र या नेटवर्क पहुँच नहीं है।</p>
+
+    <h2>बच्चे</h2>
+    <p>ऐप किसी से भी कोई डेटा नहीं लेता, बच्चों से भी नहीं, और इसमें न खाता है, न खरीद, न विज्ञापन।</p>
+
+    <h2>बदलाव</h2>
+    <p>अगर आगे कोई संस्करण कुछ इकट्ठा करने लगे, तो यह पृष्ठ उस संस्करण के जारी होने से पहले वह बताएगा, और ऊपर दिया संस्करण और दिनांक बदल जाएगा।</p>
+
+    <h2>संपर्क</h2>
+    <p>इस नीति पर सवाल: <a href="https://github.com/kaustubhupadhyaya/nitya-paath/issues">https://github.com/kaustubhupadhyaya/nitya-paath/issues</a></p>
+  </section>
+
+  <footer>
+    Nitya Paath · com.nityapaath.app · 2026-12-23 IST
+  </footer>
+</main>
+</body>
+</html>

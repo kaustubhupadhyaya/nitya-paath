@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitya Paath: credits</title>
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Saffron paper: src/design/tokens.ts, lightPalette */
+    --bg: #FFF7E8;
+    --surface: #FFFFFF;
+    --surface-2: #FFEED2;
+    --line: #F0D9B5;
+    --ink: #3A0B12;
+    --ink-2: #7A4B3A;
+    --accent-text: #B4430A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Indigo night: src/design/tokens.ts, darkPalette */
+      --bg: #100C36;
+      --surface: #1B1554;
+      --surface-2: #271E6E;
+      --line: #352B85;
+      --ink: #FFF4E0;
+      --ink-2: #CFC6EE;
+      --accent-text: #FFB81C;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.25rem 1.1rem 4rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1rem; margin-bottom: 1.25rem; }
+  h1 { margin: 0 0 .35rem; font-size: 1.55rem; line-height: 1.3; }
+  h2 { font-size: 1.12rem; line-height: 1.35; margin: 2rem 0 .6rem; color: var(--accent-text); }
+  p { margin: 0 0 .9rem; }
+  ol, ul { margin: 0 0 .9rem; padding-left: 1.3rem; }
+  li { margin: 0 0 .55rem; }
+  a { color: var(--accent-text); overflow-wrap: anywhere; }
+  code { font-size: .9em; background: var(--surface-2); border-radius: 6px; padding: .05rem .3rem; overflow-wrap: anywhere; }
+  .sub { margin: 0; color: var(--ink-2); font-size: .95rem; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: .95rem; }
+  th, td { text-align: left; border-bottom: 1px solid var(--line); padding: .45rem .5rem .45rem 0; vertical-align: top; }
+  th { color: var(--ink-2); font-weight: 600; }
+  footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--ink-2); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Credits</h1>
+    <p class="sub">Text sources, licences and fonts. Written 2026-12-23 IST. The same credit set is shown on the app's About page.</p>
+  </header>
+
+  <h2>Text sources</h2>
+  <ol>
+    <li><strong>DharmicData</strong>, <a href="https://github.com/bhavykhatri/DharmicData">github.com/bhavykhatri/DharmicData</a>, pinned at commit <code>5622969565532699f06094aec6625a6d6c456412</code>, under the <strong>Open Database License (ODbL) v1.0</strong>. It is the base text of the Ramcharitmanas (seven kand files) and of the Bhagavad Gita (18 chapter files). Its own upstreams are the IIT Kanpur Ramcharitmanas project (<a href="https://www.ramcharitmanas.iitk.ac.in/">ramcharitmanas.iitk.ac.in</a>) and the Gita Supersite (<a href="https://www.gitasupersite.iitk.ac.in/">gitasupersite.iitk.ac.in</a>). The app's verse files are a derivative database: ODbL section 4.3's notice is kept, and section 4.6's offer of the derivative database is <a href="text-database.zip">text-database.zip</a> on this site.</li>
+    <li><strong>The 1925 Belvedere Press edition of the Ramcharitmanas</strong>, Prayag, ed. Mahaveer Prasad Malviya Vaidya 'Veer', for the units DharmicData lacks. The book is public domain; the transcription on Hindi Wikisource (<a href="https://hi.wikisource.org">hi.wikisource.org</a>) is under <strong>CC BY-SA 4.0</strong>.</li>
+    <li><strong>WirelessAlien/Ramcharitmanas</strong>, <a href="https://github.com/WirelessAlien/Ramcharitmanas">github.com/WirelessAlien/Ramcharitmanas</a>, pinned at <code>a8734282b3f95648032a53447f08ad77acb2ecd4</code>, dedicated to the public domain under the <strong>Unlicense</strong>. It supplies text for cards DharmicData lacks and was consulted as a third witness.</li>
+    <li><strong>The Gita Press (Gorakhpur) edition of the Ramcharitmanas</strong>, as a check on the spelling of the verses: two scans on archive.org (<code>0081-ramcharitmanas</code> and <code>shri-ramcharitmanas-gita-press-hindi</code>) and a transcript of the same edition. 1,670 corrections on 1,513 cards follow it; they are listed in the text database. Only the verse text, which is Tulsidas's own, was used; its commentary was not.</li>
+    <li><strong>Hanuman Chalisa</strong>: a public-domain work of Tulsidas. The printed text was checked against the Gita Press booklet <em>Shri Hanuman Chalisa (Mool)</em> (archive.org, <code>gp1917-hanuman-chalisa-mool-color</code>), with shlokam.org, stotranidhi.com and vignanam.org as further witnesses; only the verse text was used from any of them.</li>
+  </ol>
+  <p>Bhagavad Gita: the Gita text comes from DharmicData (<a href="https://github.com/bhavykhatri/DharmicData">github.com/bhavykhatri/DharmicData</a>), whose source is the Gita Supersite of IIT Kanpur (<a href="https://www.gitasupersite.iitk.ac.in/">www.gitasupersite.iitk.ac.in</a>).</p>
+  <p>The Hindi and English meanings are simple meanings written for Nitya Paath using AI. They are not taken from a published translation. If a meaning looks wrong, please write on the <a href="https://github.com/kaustubhupadhyaya/nitya-paath/issues">issues page</a>. The Roman transliteration is written for Nitya Paath and is not taken from a published commentary or translation.</p>
+
+  <h2>Fonts (all SIL Open Font License 1.1)</h2>
+  <table>
+    <thead>
+      <tr><th>Font</th><th>Used for</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Tiro Devanagari Hindi (Tiro Typeworks)</td><td>verses in Hindi and Awadhi</td></tr>
+      <tr><td>Tiro Devanagari Sanskrit (Tiro Typeworks)</td><td>the Sanskrit Gita shlokas</td></tr>
+      <tr><td>Mukta (Ek Type; Regular, Medium, SemiBold, Bold)</td><td>the interface</td></tr>
+    </tbody>
+  </table>
+  <p>Each font file carries its copyright and licence notice inside it, in its name table. The licence is the <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>.</p>
+
+  <h2>App and graphics</h2>
+  <p>The app's code, card layout, share images, icon and splash belong to Nitya Paath. The ODbL covers the verse database, not the app.</p>
+
+  <footer>
+    Nitya Paath · com.nityapaath.app · 2026-12-23 IST · <a href="index.html">Download page</a> · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>

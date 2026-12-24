@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitya Paath: download / नित्य पाठ: डाउनलोड</title>
+<meta name="description" content="Download Nitya Paath for Android: the Ramcharitmanas, the Hanuman Chalisa and the Bhagavad Gita, one verse per screen, offline, free, no ads, no account.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="icon-192.png">
+<meta property="og:title" content="Nitya Paath: download">
+<meta property="og:description" content="The Ramcharitmanas, the Hanuman Chalisa and the Bhagavad Gita for Android, one verse per screen, offline, free.">
+<meta property="og:url" content="https://kaustubhupadhyaya.github.io/nitya-paath/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://kaustubhupadhyaya.github.io/nitya-paath/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+  :root {
+    color-scheme: light dark;
+    /* Saffron paper: src/design/tokens.ts, lightPalette */
+    --bg: #FFF7E8;
+    --surface: #FFFFFF;
+    --surface-2: #FFEED2;
+    --line: #F0D9B5;
+    --ink: #3A0B12;
+    --ink-2: #7A4B3A;
+    --ink-3: #A9836F;
+    --accent: #FF7A1A;
+    --accent-ink: #3A0B12;
+    --accent-text: #B4430A;
+    --r-lg: 20px;
+    --r-md: 16px;
+    --r-sm: 12px;
+    --r-pill: 999px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Indigo night: src/design/tokens.ts, darkPalette */
+      --bg: #100C36;
+      --surface: #1B1554;
+      --surface-2: #271E6E;
+      --line: #352B85;
+      --ink: #FFF4E0;
+      --ink-2: #CFC6EE;
+      --ink-3: #9A90C8;
+      --accent: #FF8A2B;
+      --accent-ink: #17124A;
+      --accent-text: #FFB81C;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 1.25rem 1.1rem 3.5rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1rem; margin-bottom: 1.25rem; }
+  .appicon { display: block; width: 56px; height: 56px; border-radius: 12px; margin: 0 0 .5rem; }
+  h1 { margin: 0; font-size: 1.9rem; line-height: 1.2; letter-spacing: .01em; }
+  .sub { margin: .2rem 0 .6rem; color: var(--ink-2); font-size: 1.15rem; }
+  .lede { margin: 0 0 .3rem; }
+  h2 {
+    font-size: 1.12rem;
+    line-height: 1.35;
+    margin: 2rem 0 .6rem;
+    color: var(--accent-text);
+  }
+  h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+  p { margin: 0 0 .8rem; }
+  ul, ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+  li { margin: 0 0 .4rem; }
+  a { color: var(--accent-text); }
+  .hi, :lang(hi) {
+    font-family: "Nirmala UI", "Mangal", "Noto Sans Devanagari", "Tiro Devanagari Hindi", serif;
+  }
+  nav.langs { margin: .5rem 0 0; font-size: .95rem; }
+  nav.langs a { margin-right: 1rem; }
+  .langmark {
+    display: inline-block;
+    font-size: .78rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+    border: 1px solid var(--line);
+    border-radius: var(--r-pill);
+    padding: .12rem .6rem;
+    margin-bottom: .8rem;
+  }
+  section .langmark { margin-top: 1.75rem; }
+  /* Letter spacing pulls Devanagari's joined letters apart. */
+  .hi .langmark { letter-spacing: 0; font-size: .85rem; }
+  .download {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-lg);
+    padding: 1.1rem;
+    margin: 1.25rem 0 0;
+  }
+  .button {
+    display: block;
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-decoration: none;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: .85rem 1rem;
+    border-radius: var(--r-pill);
+  }
+  .button:focus-visible, a:focus-visible {
+    outline: 3px solid var(--accent-text);
+    outline-offset: 2px;
+  }
+  .button-hi { display: block; text-align: center; margin: .5rem 0 0; font-size: .98rem; }
+  .build {
+    margin: 1rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: .45rem;
+    font-size: .93rem;
+  }
+  .build div {
+    display: grid;
+    grid-template-columns: 5.2rem 1fr;
+    gap: .5rem;
+    align-items: baseline;
+    border-top: 1px solid var(--line);
+    padding-top: .45rem;
+  }
+  .build dt { color: var(--ink-2); }
+  .build dd { margin: 0; overflow-wrap: anywhere; }
+  code { font-size: .9em; background: var(--surface-2); border-radius: 6px; padding: .05rem .3rem; }
+  .req { margin: .8rem 0 0; font-size: .88rem; color: var(--ink-2); }
+  .note {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    padding: .85rem 1rem;
+    font-size: .95rem;
+    color: var(--ink-2);
+  }
+  .links { list-style: none; padding: 0; }
+  .links li {
+    border: 1px solid var(--line);
+    border-radius: var(--r-sm);
+    padding: .7rem .9rem;
+    margin: 0 0 .5rem;
+    background: var(--surface);
+  }
+  .links a { font-weight: 600; }
+  .links span { display: block; color: var(--ink-2); font-size: .9rem; }
+  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; margin: 1.75rem 0; }
+  .shots img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); }
+  @media (max-width: 520px) { .shots { grid-template-columns: repeat(2, 1fr); } }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-2);
+    font-size: .88rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="appicon" src="icon-192.png" width="56" height="56" alt="">
+    <h1>Nitya Paath</h1>
+    <p class="sub" lang="hi">नित्य पाठ</p>
+    <p class="lede">The Ramcharitmanas, the Hanuman Chalisa and the Bhagavad Gita, one verse per screen, offline.</p>
+    <p class="lede" lang="hi">रामचरितमानस, हनुमान चालीसा और भगवद्गीता, एक पद एक स्क्रीन, ऑफ़लाइन।</p>
+    <nav class="langs" aria-label="Language">
+      <a href="#english">English</a>
+      <a href="#hindi" lang="hi">हिंदी</a>
+    </nav>
+  </header>
+
+  <div class="download">
+    <a class="button" href="https://github.com/kaustubhupadhyaya/nitya-paath/releases/latest/download/nitya-paath.apk">Download for Android (APK)</a>
+    <a class="button-hi" href="https://github.com/kaustubhupadhyaya/nitya-paath/releases/latest/download/nitya-paath.apk" lang="hi">Android के लिए डाउनलोड करें (APK)</a>
+    <dl class="build">
+      <div>
+        <dt>Version</dt>
+        <dd>1.0.0</dd>
+      </div>
+      <div>
+        <dt>Size</dt>
+        <dd>61 MB</dd>
+      </div>
+      <div>
+        <dt>SHA-256</dt>
+        <dd><code>feff74c72fba1ab77ea25c2be2b0e1f1e652a0db297c138ef6958f72d1c7be2d</code></dd>
+      </div>
+    </dl>
+    <p class="req">Android 7.0 or later.</p>
+  </div>
+
+  <div class="shots">
+    <img src="chalisa.webp" width="540" height="1120" alt="Hanuman Chalisa, chaupai 1, on the reading screen">
+    <img src="gita.webp" width="540" height="1120" alt="Bhagavad Gita 2.47 on the reading screen">
+    <img src="today.webp" width="540" height="1120" alt="The Today page with the three texts">
+    <img src="sundarkand-light.webp" width="540" height="1120" alt="A Sundarkand chaupai in the light theme">
+  </div>
+
+  <section id="english" lang="en">
+    <span class="langmark">English</span>
+
+    <h2>Install on Android</h2>
+    <ol>
+      <li>Open this page on your Android phone and tap the download button. The file is <code>nitya-paath.apk</code>.</li>
+      <li>When the download finishes, open the file from your browser's downloads, or from the Downloads folder.</li>
+      <li>Android asks whether this browser may install apps. Allow it (Settings, Apps, Special access, Install unknown apps, your browser), then go back and tap Install.</li>
+      <li>Google Play Protect may offer to scan the app, because it is not from Google Play. Let it scan. If it still shows a warning, the choice is yours; the SHA-256 on this page shows whether the file is the one published here.</li>
+      <li>Open Nitya Paath from your home screen or app drawer. The whole text is inside the app, so it needs no Internet connection.</li>
+    </ol>
+    <p class="note">No account, no sign-in. Nothing is collected, and the app asks for no Internet permission.</p>
+
+    <h2>What is inside</h2>
+    <ul>
+      <li>Three texts: the Ramcharitmanas (all seven kands, with Sundarkand on its own), the Hanuman Chalisa and the Bhagavad Gita.</li>
+      <li>One verse fills the screen and one swipe takes you to the next, with the verse in Roman letters and a Hindi and an English meaning.</li>
+      <li>Offline: the whole text is in the app, so it reads in airplane mode.</li>
+      <li>Free, with no ads.</li>
+      <li>No account and no sign-in.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section id="hindi" lang="hi" class="hi">
+    <span class="langmark">हिंदी</span>
+
+    <h2>Android पर स्थापित करें</h2>
+    <ol>
+      <li>यह पृष्ठ अपने Android फ़ोन पर खोलिए और डाउनलोड बटन दबाइए। फ़ाइल का नाम <code>nitya-paath.apk</code> है।</li>
+      <li>डाउनलोड पूरा होने पर फ़ाइल ब्राउज़र के डाउनलोड से, या Downloads फ़ोल्डर से खोलिए।</li>
+      <li>Android पूछेगा कि क्या यह ब्राउज़र ऐप इंस्टॉल कर सकता है। अनुमति दीजिए (सेटिंग, ऐप्स, विशेष पहुँच, अज्ञात ऐप इंस्टॉल करें, अपना ब्राउज़र), फिर लौटकर Install दबाइए।</li>
+      <li>Google Play Protect ऐप को स्कैन करने की पेशकश कर सकता है, क्योंकि यह Google Play से नहीं है। स्कैन करने दीजिए। अगर फिर भी चेतावनी दिखे, तो चुनाव आपका है; इस पृष्ठ पर दिया SHA-256 बताता है कि फ़ाइल वही है जो यहाँ प्रकाशित हुई।</li>
+      <li>नित्य पाठ को होम स्क्रीन या ऐप ड्रॉअर से खोलिए। पूरा पाठ ऐप के भीतर है, इसलिए इंटरनेट की ज़रूरत नहीं है।</li>
+    </ol>
+    <p class="note">कोई खाता नहीं, कोई साइन-इन नहीं। कुछ भी इकट्ठा नहीं किया जाता, और ऐप इंटरनेट की अनुमति नहीं मांगता।</p>
+
+    <h2>ऐप में क्या है</h2>
+    <ul>
+      <li>तीन पाठ: रामचरितमानस (सातों कांड, सुंदरकांड अलग से), हनुमान चालीसा और भगवद्गीता।</li>
+      <li>एक पद पूरी स्क्रीन पर, और एक स्वाइप पर अगला, साथ में रोमन अक्षरों में पद और हिंदी व अंग्रेज़ी अर्थ।</li>
+      <li>ऑफ़लाइन: पूरा पाठ ऐप में है, इसलिए हवाई-जहाज़ मोड में भी पढ़ा जा सकता है।</li>
+      <li>मुफ़्त, बिना विज्ञापन।</li>
+      <li>कोई खाता नहीं, कोई साइन-इन नहीं।</li>
+    </ul>
+  </section>
+
+  <h2>Updates</h2>
+  <p>The app does not update by itself. Open this page now and then, or watch <a href="https://github.com/kaustubhupadhyaya/nitya-paath/releases">the releases page on GitHub</a>. A new version installs over the old one and keeps your place and saved verses.</p>
+  <p lang="hi" class="hi">ऐप अपने आप अपडेट नहीं होता। यह पृष्ठ समय-समय पर खोलिए, या <a href="https://github.com/kaustubhupadhyaya/nitya-paath/releases">GitHub पर रिलीज़ पृष्ठ</a> देखिए। नया संस्करण पुराने के ऊपर इंस्टॉल होता है और आपकी जगह और सहेजे पद बने रहते हैं।</p>
+
+  <h2>Questions, or a mistake in a verse?</h2>
+  <p>Write on the <a href="https://github.com/kaustubhupadhyaya/nitya-paath/issues">issues page on GitHub</a>. <span lang="hi" class="hi">कुछ पूछना है, या किसी पद में गलती दिखी? <a href="https://github.com/kaustubhupadhyaya/nitya-paath/issues">GitHub के issues पृष्ठ</a> पर लिखिए।</span></p>
+
+  <h2>More / और</h2>
+  <ul class="links">
+    <li>
+      <a href="privacy.html">Privacy policy</a>
+      <span lang="hi">निजता नीति</span>
+    </li>
+    <li>
+      <a href="credits.html">Credits</a>
+      <span>Text sources, licences and fonts. <span lang="hi">पाठ के स्रोत, लाइसेंस और फ़ॉन्ट।</span></span>
+    </li>
+    <li>
+      <a href="text-database.zip">Text database (ODbL)</a>
+      <span>The verse database the app is built from, offered under the Open Database License v1.0. <span lang="hi">जिस पद्य-डेटाबेस से ऐप बना है, Open Database License v1.0 के अंतर्गत।</span></span>
+    </li>
+  </ul>
+
+  <footer>
+    Nitya Paath · com.nityapaath.app · 2026-12-25 IST
+  </footer>
+</main>
+</body>
+</html>
